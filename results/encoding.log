@@ -1,0 +1,47 @@
+$ cwebp -version
+1.6.0
+libsharpyuv: 0.4.2
+
+$ cwebp -lossless -exact fixtures/rgb_opaque.png -o fixtures/rgb_opaque.webp
+Saving file 'fixtures/rgb_opaque.webp'
+File:      fixtures/rgb_opaque.png
+Dimension: 32 x 24
+Output:    92 bytes (0.96 bpp)
+Lossless-ARGB compressed size: 92 bytes
+  * Header size: 55 bytes, image data size: 11
+  * Lossless features used: PALETTE
+  * Precision Bits: histogram=5 cache=0
+  * Palette size:   4
+
+$ cwebp -lossless -exact fixtures/rgba_opaque.png -o fixtures/rgba_opaque.webp
+Saving file 'fixtures/rgba_opaque.webp'
+File:      fixtures/rgba_opaque.png
+Dimension: 32 x 24
+Output:    92 bytes (0.96 bpp)
+Lossless-ARGB compressed size: 92 bytes
+  * Header size: 55 bytes, image data size: 11
+  * Lossless features used: PALETTE
+  * Precision Bits: histogram=5 cache=0
+  * Palette size:   4
+
+$ cwebp -lossless -exact fixtures/rgba_semitransparent.png -o fixtures/rgba_semitransparent.webp
+Saving file 'fixtures/rgba_semitransparent.webp'
+File:      fixtures/rgba_semitransparent.png
+Dimension: 32 x 24
+Output:    126 bytes (1.31 bpp)
+Lossless-ARGB compressed size: 126 bytes
+  * Header size: 77 bytes, image data size: 24
+  * Lossless features used: PALETTE
+  * Precision Bits: histogram=5 cache=0
+  * Palette size:   7
+
+$ cwebp -lossless -exact fixtures/rgba_transparent.png -o fixtures/rgba_transparent.webp
+Saving file 'fixtures/rgba_transparent.webp'
+File:      fixtures/rgba_transparent.png
+Dimension: 32 x 24
+Output:    124 bytes (1.29 bpp)
+Lossless-ARGB compressed size: 124 bytes
+  * Header size: 75 bytes, image data size: 24
+  * Lossless features used: PALETTE
+  * Precision Bits: histogram=5 cache=0
+  * Palette size:   7

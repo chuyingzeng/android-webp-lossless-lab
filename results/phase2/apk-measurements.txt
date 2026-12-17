@@ -1,0 +1,28 @@
+Original PNG: replaced=0 retained=4 total=556 B saved=0 B reduction=0.00%
+Strategy 1: replaced=4 retained=0 total=434 B saved=122 B reduction=21.94%
+Strategy 2: replaced=3 retained=1 total=477 B saved=79 B reduction=14.21%
+
+A.apk: 856565 B; asset ZIP payload=556 B; other APK bytes=856009 B
+  assets/rgb_opaque.png: file=129 B, ZIP payload=129 B, method=STORED
+  assets/rgba_opaque.png: file=135 B, ZIP payload=135 B, method=STORED
+  assets/rgba_semitransparent.png: file=146 B, ZIP payload=146 B, method=STORED
+  assets/rgba_transparent.png: file=146 B, ZIP payload=146 B, method=STORED
+B.apk: 856488 B; asset ZIP payload=477 B; other APK bytes=856011 B
+  assets/rgb_opaque.webp: file=92 B, ZIP payload=92 B, method=STORED
+  assets/rgba_opaque.png: file=135 B, ZIP payload=135 B, method=STORED
+  assets/rgba_semitransparent.webp: file=126 B, ZIP payload=126 B, method=STORED
+  assets/rgba_transparent.webp: file=124 B, ZIP payload=124 B, method=STORED
+DEX and AndroidManifest.xml bytes: identical
+A minus B: APK=77 B; asset ZIP payload=79 B; other APK bytes=-2 B
+
+A.apk SHA-256: c943bfbebc9ed16862b87e8ab163b070a1e55d036ac7c3fb61ac09657ed1b51f
+  Verified using v2 scheme (APK Signature Scheme v2): true
+  Signer #1 certificate SHA-256 digest: 166518cd8c12d6ba7500f5aa1ea269ed1b305142149e94f99e9e286bb3cbf8bd
+
+B.apk SHA-256: 1aa3b72fce89926b9d7414dcb09138f0cb96ffc37e783416398930d9726480f7
+  Verified using v2 scheme (APK Signature Scheme v2): true
+  Signer #1 certificate SHA-256 digest: 166518cd8c12d6ba7500f5aa1ea269ed1b305142149e94f99e9e286bb3cbf8bd
+
+Clean-build APK ZIP layout (bytes)
+A: local headers and filenames=1092; local extra=9; other local bytes=0; signing block=4096; central directory and EOCD=1402
+B: local headers and filenames=1095; local extra=5; other local bytes=0; signing block=4096; central directory and EOCD=1405

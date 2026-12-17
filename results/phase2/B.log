@@ -1,0 +1,22 @@
+$ adb install -r build/phase2/B.apk
+Performing Streamed Install
+Success
+
+$ adb shell am force-stop org.example.webplosslesslab
+$ adb shell am start -W -n org.example.webplosslesslab/.MainActivity
+Starting: Intent { cmp=org.example.webplosslesslab/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: org.example.webplosslesslab/.MainActivity
+TotalTime: 979
+WaitTime: 993
+Complete
+
+$ adb logcat -d -v threadtime --pid=4890 WebPApkComparison:I *:S
+--------- beginning of main
+12-17 08:31:34.191  4890  4890 I WebPApkComparison: BEGIN api=34 premultipliedRequested=true
+12-17 08:31:34.227  4890  4890 I WebPApkComparison: DISPLAY asset=rgb_opaque.webp size=32x24 config=ARGB_8888 hasAlpha=false isPremultiplied=false
+12-17 08:31:34.235  4890  4890 I WebPApkComparison: DISPLAY asset=rgba_opaque.png size=32x24 config=ARGB_8888 hasAlpha=true isPremultiplied=true
+12-17 08:31:34.237  4890  4890 I WebPApkComparison: DISPLAY asset=rgba_semitransparent.webp size=32x24 config=ARGB_8888 hasAlpha=true isPremultiplied=true
+12-17 08:31:34.239  4890  4890 I WebPApkComparison: DISPLAY asset=rgba_transparent.webp size=32x24 config=ARGB_8888 hasAlpha=true isPremultiplied=true
+12-17 08:31:34.259  4890  4890 I WebPApkComparison: END displayed=4

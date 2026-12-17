@@ -1,0 +1,7 @@
+--------- beginning of main
+12-17 07:18:16.400  5027  5027 I WebPLosslessLab: BEGIN api=34 release=14 build=UE1A.230829.050 abi=x86_64 scaled=false sampleSize=1 preferredConfig=ARGB_8888 preferredColorSpace=sRGB premultiplied=false
+12-17 07:18:16.407  5027  5027 I WebPLosslessLab: case=rgb_opaque; png=129B 32x24 hasAlpha=false config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; webp=92B 32x24 hasAlpha=false config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; sizeEqual=true; pixelsEqual=true; hasAlphaDiffers=false
+12-17 07:18:16.415  5027  5027 I WebPLosslessLab: case=rgba_opaque; png=135B 32x24 hasAlpha=true config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; webp=92B 32x24 hasAlpha=false config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; sizeEqual=true; pixelsEqual=true; hasAlphaDiffers=true
+12-17 07:18:16.420  5027  5027 I WebPLosslessLab: case=rgba_semitransparent; png=146B 32x24 hasAlpha=true config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; webp=126B 32x24 hasAlpha=true config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; sizeEqual=true; pixelsEqual=true; hasAlphaDiffers=false
+12-17 07:18:16.421  5027  5027 I WebPLosslessLab: case=rgba_transparent; png=146B 32x24 hasAlpha=true config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; webp=124B 32x24 hasAlpha=true config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; sizeEqual=true; pixelsEqual=true; hasAlphaDiffers=false
+12-17 07:18:16.421  5027  5027 I WebPLosslessLab: END cases=4

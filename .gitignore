@@ -1,0 +1,33 @@
+# Build output and local tooling
+/.gradle/
+/.kotlin/
+/.idea/
+/.tools/
+/sdk/
+/android-sdk/
+**/build/
+local.properties
+*.iml
+__pycache__/
+*.apk
+*.aab
+*.jar
+!/gradle/wrapper/gradle-wrapper.jar
+
+# Local credentials and configuration
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Archived experiment logs
+*.log
+!/results/encoding.log
+!/results/android-api34.log
+!/results/phase2/diagnostics.log
+!/results/phase2/A.log
+!/results/phase2/B.log

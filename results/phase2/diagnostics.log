@@ -1,0 +1,25 @@
+$ adb install -r build/phase2/diagnostics.apk
+Performing Streamed Install
+Success
+
+$ adb shell am force-stop org.example.webplosslesslab
+$ adb shell am start -W -n org.example.webplosslesslab/.MainActivity
+Starting: Intent { cmp=org.example.webplosslesslab/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: org.example.webplosslesslab/.MainActivity
+TotalTime: 919
+WaitTime: 923
+Complete
+
+$ adb logcat -d -v threadtime --pid=4728 WebPLosslessLab:I *:S
+--------- beginning of main
+12-17 08:31:27.245  4728  4728 I WebPLosslessLab: BEGIN api=34 release=14 build=UE1A.230829.050 abi=x86_64 scaled=false sampleSize=1 preferredConfig=ARGB_8888 preferredColorSpace=sRGB premultiplied=false
+12-17 08:31:27.252  4728  4728 I WebPLosslessLab: case=rgb_opaque; png=129B 32x24 hasAlpha=false config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; webp=92B 32x24 hasAlpha=false config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; sizeEqual=true; pixelsEqual=true; hasAlphaDiffers=false
+12-17 08:31:27.254  4728  4728 I WebPLosslessLab: case=rgba_opaque; png=135B 32x24 hasAlpha=true config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; webp=92B 32x24 hasAlpha=false config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; sizeEqual=true; pixelsEqual=true; hasAlphaDiffers=true
+12-17 08:31:27.257  4728  4728 I WebPLosslessLab: case=rgba_semitransparent; png=146B 32x24 hasAlpha=true config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; webp=126B 32x24 hasAlpha=true config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; sizeEqual=true; pixelsEqual=true; hasAlphaDiffers=false
+12-17 08:31:27.259  4728  4728 I WebPLosslessLab: case=rgba_transparent; png=146B 32x24 hasAlpha=true config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; webp=124B 32x24 hasAlpha=true config=ARGB_8888 colorSpace=sRGB IEC61966-2.1; sizeEqual=true; pixelsEqual=true; hasAlphaDiffers=false
+12-17 08:31:27.259  4728  4728 I WebPLosslessLab: END cases=4
+12-17 08:31:27.259  4728  4728 I WebPLosslessLab: ALPHA_BRANCH asset=rgba_opaque.png hasAlpha=true branch=ALPHA_PATH
+12-17 08:31:27.259  4728  4728 I WebPLosslessLab: ALPHA_BRANCH asset=rgba_opaque.webp hasAlpha=false branch=OPAQUE_PATH
+12-17 08:31:27.261  4728  4728 I WebPLosslessLab: NEGATIVE_CONTROL original=rgb_opaque.png candidate=rgb_changed.webp originalBytes=129 candidateBytes=94 originalSize=32x24 candidateSize=32x24 sizeEqual=true pixelsEqual=false differentPixels=1 replaceAllowed=false reason=PIXELS_DIFFER
