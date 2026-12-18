@@ -1,6 +1,6 @@
 # 像素一样，就能替换 PNG 吗？
 
-在 Android 上实测无损 WebP 与 `Bitmap.hasAlpha()`。它用四组自制素材检查 PNG 转为无损 WebP 后的文件大小、解码尺寸、ARGB 像素和位图属性，再比较两种资源替换策略与实际 APK 体积。配套 CSDN 博客：。
+在 Android 上实测无损 WebP 与 `Bitmap.hasAlpha()`。它用四组自制素材检查 PNG 转为无损 WebP 后的文件大小、解码尺寸、ARGB 像素和位图属性，再比较两种资源替换策略与实际 APK 体积。配套 CSDN 博客：https://blog.csdn.net/m0_68978636/article/details/172674986?spm=1001.2014.3001.5502。
 
 在 Android 14 上，**全不透明 RGBA PNG 与对应 WebP 的宽高及全部 768 个 ARGB 值一致，`hasAlpha()` 却从 PNG 的 `true` 变为 WebP 的 `false`。**依赖该属性的程序可能走到不同的条件分支。[原始 Android 日志](results/android-api34.log)
 
